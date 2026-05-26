@@ -4,11 +4,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What This Is
 
-A single-file Tetris game (`tetris.html`) — pure HTML/CSS/JavaScript with no dependencies. Open in any browser to play.
+A single-file Tetris game (`俄罗斯方块.html`) — pure HTML/CSS/JavaScript with no dependencies. Open in any browser to play.
 
 ## How to Run
 
-Just open `tetris.html` in a web browser. No build step, no server, no dependencies.
+Just open `俄罗斯方块.html` in a web browser. No build step, no server, no dependencies.
 
 ## Architecture
 
@@ -27,7 +27,7 @@ The entire game lives in one file with these sections:
 
 ## Key Files
 
-- `tetris.html` — the entire application
+- `俄罗斯方块.html` — the entire application
 
 ## Game Data Flow
 

@@ -751,7 +751,6 @@ document.querySelectorAll('.ctrl-btn').forEach(btn => {
       case 'rotate':   rotatePiece(); break;
     }
   });
-  btn.addEventListener('touchstart', e => e.preventDefault());
 });
 
 document.getElementById('holdBtn').addEventListener('click', holdCurrentPiece);
