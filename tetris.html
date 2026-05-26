@@ -535,11 +535,9 @@ function checkGoal() {
 // ======================== 硬降 ========================
 function hardDrop() {
   if (!currentPiece || paused || gameOver) return;
-  let d = 0;
   while (!collision(currentPiece.shape, currentPiece.x, currentPiece.y + 1)) {
-    currentPiece.y++; d++;
+    currentPiece.y++;
   }
-  score += d * 2;
   checkGoal();
   updateUI();
   lockPiece();
