@@ -150,7 +150,15 @@
     .game-container { flex-direction: column; align-items: center; gap: 15px; }
     .side-panel { flex-direction: row; flex-wrap: wrap; justify-content: center; min-width: auto; }
     .panel-box { flex: 1; min-width: 100px; }
-    .controls { display: none; }
+    .controls { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+    .ctrl-btn { width: 48px; height: 48px; font-size: 18px; }
+    .ctrl-btn.wide { width: 106px; }
+    .game-wrapper { padding: 10px; }
+    .side-panel { gap: 10px; }
+    .panel-box { padding: 10px; min-width: 70px; }
+    .panel-box .value { font-size: 22px; }
+    .panel-box h3 { font-size: 12px; }
+    canvas#board { max-width: 100%; height: auto; }
   }
 </style>
 </head>
@@ -523,7 +531,7 @@ function gameLoop() {
   if (!gameOver && !paused) {
     frameCount++;
     // Drop every N frames based on level
-    const dropSpeed = Math.max(5, 30 - (level - 1) * 2);
+    const dropSpeed = Math.max(5, Math.floor((30 - (level - 1) * 2) * 4 / 3));
     if (frameCount >= dropSpeed) {
       frameCount = 0;
       if (currentPiece) {
